@@ -44,7 +44,7 @@
   "r2_buckets": [
     {
       "binding": "UPLOADS",
-      "bucket_name": "gitflare-uploads"
+      "bucket_name": "git-forkhub"
     }
   ]
 }
