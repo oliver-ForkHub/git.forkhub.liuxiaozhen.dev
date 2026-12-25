@@ -23,13 +23,13 @@
   },
   "vars": {
     // Required: GitHub username or organization name (e.g. "octocat")
-    "GITHUB_OWNER": "",
+    "GITHUB_OWNER": "oliver-forkhub",
     // Optional: Custom site brand name displayed in header, footer, and page titles
-    "SITE_NAME": "Gitflare",
+    "SITE_NAME": "Forkhub",
     // Optional: Public origin for CSRF & canonical URLs (defaults to request origin)
     "APP_ORIGIN": "",
     // Optional: Public custom domain bound to the R2 UPLOADS bucket (e.g. "https://assets.example.com")
-    "R2_PUBLIC_ORIGIN": "",
+    "R2_PUBLIC_ORIGIN": "https://resource.git.forkhub.liuxiaozhen.dev",
     // Optional: Enable R2 caching & link rewriting for public repo/README images ("true" | "false", requires UPLOADS + R2_PUBLIC_ORIGIN)
     "R2_REPO_IMAGE_CACHE": "true",
     // Optional: Key prefix in the UPLOADS R2 bucket for cached repo images (can be matched by an R2 Lifecycle Rule)
